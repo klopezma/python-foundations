@@ -12,4 +12,4 @@ Focus areas:
 - Linked lists
 
 Goal:
-Develop strong problem-solving ability and clean implementation skills for reference. 
+Develop strong problem-solving ability and clean implementation skills for reference.
